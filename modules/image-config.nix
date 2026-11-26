@@ -180,5 +180,5 @@
   users.mutableUsers = true;
   users.users.root.initialHashedPassword = "nixos";
 
-  system.stateVersion = "25.05";
+  system.stateVersion = "26.11";
 }
