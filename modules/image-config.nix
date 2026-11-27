@@ -31,6 +31,9 @@
       "xhci_pci"
       "usb_storage"
       "usbhid"
+      "vfat"
+      "nls_cp437"
+      "nls_iso8859-1"
     ];
 
     loader.systemd-boot.enable = true;
@@ -79,7 +82,8 @@
       echo Extracting Asahi firmware...
       mkdir -p /tmp/.fwsetup/{esp,extracted}
 
-      mount /dev/disk/by-partuuid/`cat /proc/device-tree/chosen/asahi,efi-system-partition` /tmp/.fwsetup/esp
+      partuuid=$(cat /proc/device-tree/chosen/asahi,efi-system-partition | tr -dc '[[:graph:]]')
+      mount /dev/disk/by-partuuid/$partuuid /tmp/.fwsetup/esp
       asahi-fwextract /tmp/.fwsetup/esp/asahi /tmp/.fwsetup/extracted
       umount /tmp/.fwsetup/esp
 
