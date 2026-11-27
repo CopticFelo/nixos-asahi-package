@@ -12,7 +12,7 @@ let
   partInfo = import (image + "/partinfo.nix");
 
   installerData = generateInstallerData {
-    baseUrl = "https://cdn.qeden.dev";
+    baseUrl = "https://github.com/CopticFelo/NixOS-installer-data/releases/download/";
     inherit partInfo version;
   };
 in
@@ -69,7 +69,7 @@ stdenv.mkDerivation (finalAttrs: {
   '';
 
   meta = {
-    homepage = "https://nixos-asahi.qeden.dev";
+    homepage = "https://github.com/CopticFelo/nixos-asahi-package";
     platforms = [ "aarch64-linux" ];
     licence = lib.licenses.mit;
   };
