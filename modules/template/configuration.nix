@@ -13,9 +13,8 @@
   };
 
   hardware.asahi = {
-    peripheralFirmwareDirectory = /boot/asahi;
+    enable = true;
     setupAsahiSound = true;
-    useExperimentalGPUDriver = true;
   };
 
   zramSwap = {
