@@ -37,7 +37,7 @@ stdenv.mkDerivation (finalAttrs: {
     runHook preBuild
 
     diskImage="${image.name}.img"
-    installerData="installer_data-${finalAttrs.version}.json"
+    installerData="installer_data.json"
     pkgZip="${finalAttrs.pname}-${finalAttrs.version}.zip"
 
     eval "$(
