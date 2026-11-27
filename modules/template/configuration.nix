@@ -44,6 +44,7 @@
 
   users.mutableUsers = true;
 
+  # REMEMBER TO USE "passwd" AFTER ENABLING THIS TO NOT GET LOCKED OUT
   # users.users.alice = {
   #   isNormalUser = true;
   #   extraGroups = [ "wheel" ];
