@@ -20,6 +20,8 @@ lib.generators.toJSON { } {
 
       package = baseUrl + "/os/" + pkgName + ".zip";
 
+      icon = "NixOS.icns";
+
       supported_fw = [
         "12.3"
         "12.3.1"

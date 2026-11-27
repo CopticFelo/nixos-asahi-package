@@ -15,6 +15,8 @@ let
     baseUrl = "https://github.com/CopticFelo/NixOS-installer-data/releases/download/";
     inherit partInfo version;
   };
+
+  nixosIcon = ./assets/NixOS.icns;
 in
 
 stdenv.mkDerivation (finalAttrs: {
@@ -51,6 +53,8 @@ stdenv.mkDerivation (finalAttrs: {
     pushd package/ > /dev/null
 
     rm -rf esp/EFI/nixos/.extra-files
+
+    cp ${lib.escapeShellArg nixosIcon} ./NixOS.icns
 
     echo -n 'creating compressed archive:'
     7z a -tzip -r -mx1 -bso0 ../"$pkgZip" ./.
