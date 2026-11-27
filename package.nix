@@ -12,7 +12,7 @@ let
   partInfo = import (image + "/partinfo.nix");
 
   installerData = generateInstallerData {
-    baseUrl = "https://github.com/CopticFelo/NixOS-installer-data/releases/download/";
+    baseUrl = "https://github.com/CopticFelo/NixOS-installer-data/releases/download";
     inherit partInfo version;
   };
 
