@@ -27,8 +27,10 @@ if true; then
 
   export VERSION_FLAG=https://cdn.asahilinux.org/installer/latest
   export INSTALLER_BASE=https://cdn.asahilinux.org/installer
-  export INSTALLER_DATA=https://cdn.qeden.dev/data/installer_data.json
-  export REPO_BASE=https://cdn.qeden.dev
+  export INSTALLER_DATA=https://raw.githubusercontent.com/CopticFelo/NixOS-installer-data/refs/heads/main/installer_data.json
+  export REPO_BASE=https://github.com/CopticFelo/NixOS-installer-data/releases/download
+  # export INSTALLER_DATA=http://localhost:8000/installer_data.json
+  # export REPO_BASE=http://localhost:8000/
 
   TMP=/tmp/asahi-install
 
