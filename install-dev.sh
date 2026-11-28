@@ -25,10 +25,12 @@ if true; then
     exit 1
   fi
 
-  export VERSION_FLAG=https://cdn.asahilinux.org/installer-dev/latest
-  export INSTALLER_BASE=https://cdn.asahilinux.org/installer-dev
-  export INSTALLER_DATA=http://localhost:8000/installer_data.json
-  export REPO_BASE=http://localhost:8000/
+  export VERSION_FLAG=https://github.com/CopticFelo/asahi-installer/releases/download/v0.9.3/latest
+  export INSTALLER_BASE=https://github.com/CopticFelo/asahi-installer/releases/download/v0.9.3
+  export INSTALLER_DATA=https://raw.githubusercontent.com/CopticFelo/NixOS-installer-data/refs/heads/main/installer_data.json
+  export REPO_BASE=https://github.com/CopticFelo/NixOS-installer-data/releases/download
+  # export INSTALLER_DATA=http://localhost:8000/installer_data.json
+  # export REPO_BASE=http://localhost:8000/
 
   export EXPERT=1
 
