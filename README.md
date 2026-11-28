@@ -3,6 +3,9 @@
 A package that enables easy installation of NixOS onto bare metal Apple Silicon Macs using the [asahi-installer](https://asahilinux.org/)
 and derivations from [nixos-apple-silicon](https://github.com/tpwrules/nixos-apple-silicon).
 
+> [!WARNING]
+> This is a semi-maintained fork of [quinneden/nixos-asahi-package](https://github.com/quinneden/nixos-asahi-package) use at your own risk
+
 > [!NOTE]
 > This project is a work in progress and code will change. Contributions and issues are appreciated.
 
@@ -11,11 +14,11 @@ and derivations from [nixos-apple-silicon](https://github.com/tpwrules/nixos-app
 Using the installer script:
 
 ```bash
-curl -sL -o install-nixos.sh "https://nixos-asahi.qeden.dev/install"
+curl -sL -o install-nixos.sh "https://copticfelo.github.io/nixos-asahi-package/install.sh"
 sh ./install-nixos.sh
 
 # or if you're feeling reckless
-sh <(curl -sL "https://nixos-asahi.qeden.dev/install")
+sh <(curl -sL "https://copticfelo.github.io/nixos-asahi-package/install.sh")
 ```
 
 This is a modified copy of the bootstrap script from the [asahi-installer](https://github.com/asahilinux/asahi-installer)
@@ -27,6 +30,9 @@ repository. Be sure to follow the instructions carefully, as it is possible a mi
 > An aarch64-linux machine is required to build the NixOS disk image.
 > See the [darwin-builder section](https://nixos.org/manual/nixpkgs/stable/#sec-darwin-builder)
 > of the nixpkgs manual for information on setting up a nix builder vm on MacOS.
+
+> [!WARNING]
+> I didn't test or build the btrfs images as of now
 
 ```bash
 nix build .#packages.aarch64-linux.installerPackage.btrfs # or .ext4
@@ -40,6 +46,7 @@ nix build .#packages.aarch64-linux.image.btrfs # or .ext4
 
 Credits go to:
 
+- [quinneden/nixos-asahi-package](https://github.com/quinneden/nixos-asahi-package) for originally making this flake to build NixOS for the asahi installer
 - [tpwrules/nixos-apple-silicon](https://github.com/tpwrules/nixos-apple-silicon) for providing the derivations for all of the Asahi packages as well as the NixOS module that implements them.
 - [Asahi Linux](https://github.com/asahilinux) for providing the necessary tools and infrastructure for enabling Linux on Apple Silicon.
 
